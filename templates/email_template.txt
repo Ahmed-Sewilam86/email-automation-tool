@@ -1,0 +1,10 @@
+Dear {name},
+
+Thank you for being a valued customer. We wanted to reach out to share some exciting updates with you.
+
+We appreciate your continued support and look forward to serving you in the future.
+
+If you have any questions, please don't hesitate to contact us.
+
+Best regards,
+{from_name}

@@ -1,0 +1,26 @@
+# Config (contains SMTP credentials)
+config.py
+
+# Virtual Environment
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Input files (contact data)
+input/*.csv
+input/*.xlsx
+input/*.xls
+
+# Send reports
+send_report_*.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
